@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pricing plans</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <section class="pricing" aria-labelledby="pricing-title">
+    <div class="head">
+      <h2 id="pricing-title">Simple pricing for every team</h2>
+      <p class="lead">Pick a plan and switch billing any time. Yearly billing is about 20% cheaper.</p>
+      <div class="toggle" role="group" aria-label="Billing period">
+        <button type="button" id="monthly" class="active" aria-pressed="true">Monthly</button>
+        <button type="button" id="yearly" aria-pressed="false">Yearly</button>
+      </div>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <h3>Starter</h3>
+        <p class="blurb">For one person trying things out.</p>
+        <p class="price-row">
+          <span class="currency">₹</span>
+          <span class="price" data-monthly="299" data-yearly="2870">299</span>
+          <span class="unit">per month</span>
+        </p>
+        <ul class="features">
+          <li>1 project</li>
+          <li>2 GB storage</li>
+          <li>Basic reports</li>
+          <li>Email support</li>
+          <li>Mobile app access</li>
+        </ul>
+        <button type="button" class="cta">Choose Starter</button>
+      </article>
+
+      <article class="card popular">
+        <span class="ribbon">Popular</span>
+        <h3>Pro</h3>
+        <p class="blurb">For freelancers and small teams.</p>
+        <p class="price-row">
+          <span class="currency">₹</span>
+          <span class="price" data-monthly="799" data-yearly="7670">799</span>
+          <span class="unit">per month</span>
+        </p>
+        <ul class="features">
+          <li>10 projects</li>
+          <li>50 GB storage</li>
+          <li>Advanced reports</li>
+          <li>Priority email support</li>
+          <li>Custom domain</li>
+        </ul>
+        <button type="button" class="cta">Choose Pro</button>
+      </article>
+
+      <article class="card">
+        <span class="ribbon value">Best Value</span>
+        <h3>Team</h3>
+        <p class="blurb">For companies that work together.</p>
+        <p class="price-row">
+          <span class="currency">₹</span>
+          <span class="price" data-monthly="1499" data-yearly="14390">1,499</span>
+          <span class="unit">per month</span>
+        </p>
+        <ul class="features">
+          <li>Unlimited projects</li>
+          <li>500 GB storage</li>
+          <li>Team dashboards</li>
+          <li>Phone and chat support</li>
+          <li>Admin controls</li>
+        </ul>
+        <button type="button" class="cta">Choose Team</button>
+      </article>
+    </div>
+  </section>
+</body>
+</html>
